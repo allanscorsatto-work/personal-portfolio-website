@@ -1,0 +1,8 @@
+# Windows
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
